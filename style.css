@@ -1,13 +1,50 @@
 body {
-    background: linear-gradient(rgb(78, 78, 78), rgba(255, 255, 255, 0.0001));
     width: 100vw;
     height: 100vh;
     position: relative;
+    z-index: 0;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(rgb(78, 78, 78), rgba(255, 255, 255, 0.0001)), url("/images/paper.jpeg");
+    background-size: cover;
+    background-repeat: repeat;
 }
 
 .loadingh1 {
     position: relative;
     top: 50%;
     left: 47%;
+    font-family: Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 75px;
     width: max-content;
+
+}
+
+.titleh2 {
+    position: relative;
+    top: 50%;
+    left: 47%;
+    font-family: Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: italic;
+    width: max-content;
+}
+
+.dots-1 {
+    width: 60px;
+    aspect-ratio: 6;
+    background: radial-gradient(circle closest-side, #000 90%, #0000) 0/calc(100%/3) 100% space;
+    clip-path: inset(0 100% 0 0);
+    animation: d1 1s steps(4) infinite;
+    position: absolute;
+    top: 54.6%;
+    left: 55.8%;
+}
+
+@keyframes d1 {
+    to {
+        clip-path: inset(0 -34% 0 0)
+    }
 }
