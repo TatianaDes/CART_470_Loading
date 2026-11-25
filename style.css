@@ -1,0 +1,13 @@
+body {
+    background: linear-gradient(rgb(78, 78, 78), rgba(255, 255, 255, 0.0001));
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+}
+
+.loadingh1 {
+    position: relative;
+    top: 50%;
+    left: 47%;
+    width: max-content;
+}
