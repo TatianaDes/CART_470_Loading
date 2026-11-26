@@ -21,30 +21,35 @@ body {
 
 }
 
+.loadingh1:after {
+    overflow: hidden;
+    display: inline-block;
+    vertical-align: bottom;
+    -webkit-animation: ellipsis steps(4, end) 900ms infinite;
+    animation: ellipsis steps(4, end) 900ms infinite;
+    content: "\2026";
+    width: 0px;
+}
+
+@keyframes ellipsis {
+    to {
+        width: 1.25em;
+    }
+}
+
+@-webkit-keyframes ellipsis {
+    to {
+        width: 1.25em;
+    }
+}
+
 .titleh2 {
     position: relative;
     top: 50%;
-    left: 47%;
+    left: 49%;
     font-family: Helvetica, sans-serif;
     font-weight: 400;
     font-size: 35px;
     font-style: italic;
     width: max-content;
-}
-
-.dots-1 {
-    width: 60px;
-    aspect-ratio: 6;
-    background: radial-gradient(circle closest-side, #000 90%, #0000) 0/calc(100%/3) 100% space;
-    clip-path: inset(0 100% 0 0);
-    animation: d1 1s steps(4) infinite;
-    position: absolute;
-    top: 54.6%;
-    left: 55.8%;
-}
-
-@keyframes d1 {
-    to {
-        clip-path: inset(0 -34% 0 0)
-    }
 }
