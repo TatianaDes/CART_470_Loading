@@ -8,27 +8,45 @@ body {
     background: linear-gradient(rgb(78, 78, 78), rgba(255, 255, 255, 0.0001)), url("/images/paper.jpeg");
     background-size: cover;
     background-repeat: repeat;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+}
+
+.loadingContainer {
+    display: flex;
+    flex-direction: row;
+    width: 300px;
 }
 
 .loadingh1 {
     position: relative;
-    top: 50%;
-    left: 47%;
     font-family: Helvetica, sans-serif;
     font-weight: 400;
     font-size: 75px;
-    width: max-content;
-
+    margin: 0;
 }
 
-.loadingh1:after {
+#ellipsisContainer {
+    position: relative;
+    font-family: Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 75px;
+    margin: 0;
+}
+
+#ellipsisContainer:after {
     overflow: hidden;
     display: inline-block;
     vertical-align: bottom;
-    -webkit-animation: ellipsis steps(4, end) 900ms infinite;
+    width: 0px;
+        -webkit-animation: ellipsis steps(4, end) 900ms infinite;
     animation: ellipsis steps(4, end) 900ms infinite;
     content: "\2026";
-    width: 0px;
 }
 
 @keyframes ellipsis {
@@ -45,8 +63,6 @@ body {
 
 .titleh2 {
     position: relative;
-    top: 50%;
-    left: 49%;
     font-family: Helvetica, sans-serif;
     font-weight: 400;
     font-size: 35px;
