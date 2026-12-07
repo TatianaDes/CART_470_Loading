@@ -1,15 +1,16 @@
 
 window.onload = async function () {
+    // the images, videos, and audio are not the final ones, they are just placeholders to test, they need to be changed or called comewhere else
     let imagesnames = [
-        "images/1.jpg", "images/2.jpg", "images/3.jpg", "images/4.jpg", "images/5.jpg", "images/6.jpg", "images/7.jpg"
+        //"images/1.jpg", "images/2.jpg", "images/3.jpg", "images/4.jpg", "images/5.jpg", "images/6.jpg", "images/7.jpg"
     ];
 
     let videosnames = [
-        "videos/1.mp4", "videos/2.mp4", "videos/3.mp4", "videos/4.mp4", "videos/5.mp4", "videos/6.mp4"
+        //"videos/1.mp4", "videos/2.mp4", "videos/3.mp4", "videos/4.mp4", "videos/5.mp4", "videos/6.mp4"
     ];
 
     let audiosnames = [
-        "audios/1.mp3"
+        //"audios/1.mp3"
     ];
 
 
